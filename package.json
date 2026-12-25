@@ -1,0 +1,55 @@
+{
+  "name": "n8n-nodes-llmfork",
+  "version": "0.1.0",
+  "description": "Community n8n node for LLMFork AI gateway (Auto-Cache, workflow spend tags, fallback chains, embeddings, Whisper audio transcription)",
+  "license": "MIT",
+  "author": "LLMFork Ops <ops@llmfork.com>",
+  "homepage": "https://github.com/llmfork/n8n-nodes-llmfork",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/llmfork/n8n-nodes-llmfork.git"
+  },
+  "bugs": {
+    "url": "https://github.com/llmfork/n8n-nodes-llmfork/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "keywords": [
+    "n8n-community-node-package",
+    "llmfork",
+    "ai",
+    "llm",
+    "openai",
+    "anthropic",
+    "auto-cache",
+    "whatsapp",
+    "evolution-api"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/LlmForkApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/LlmFork/LlmFork.node.js"
+    ]
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
